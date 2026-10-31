@@ -16,7 +16,7 @@
 |--------------|-------------|
 | 📱 Phone | (+92) 3189175285 |
 | ✉️ Email | obaidullah.miakhil.khan@gmail.com |
-| 🌐 Website | http://bit.ly/3UQbkR0 |
+| 🌐 Website | www.Obaidullah.online |
 | 💼 LinkedIn | https://www.linkedin.com/in/obaidullah-miakhil-b28a16248/ |
 | 💬 WhatsApp | +923189175285 |
 | 📍 Address | E11/3 Islamabad, 44000, Pakistan |
